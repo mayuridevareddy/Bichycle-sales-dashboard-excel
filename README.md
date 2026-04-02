@@ -2,8 +2,6 @@
 
 <div align="center">
 
-![Dashboard Preview](sales_Excel__dashboard.png)
-
 <br/>
 
 [![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)](https://www.microsoft.com/en-us/microsoft-365/excel)
@@ -128,6 +126,11 @@ Channel Partners & Midmarket              3%
 
 ---
 
+
+
+
+<img width="2386" height="1291" alt="image" src="https://github.com/user-attachments/assets/2037da4b-8cd9-4468-8b9a-64af93c33672" />
+
 ## 🛠️ Tools & Technologies
 
 <div align="center">
@@ -185,11 +188,7 @@ Contributions, issues, and feature requests are welcome!
 
 ---
 
-## 📄 License
 
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
-
----
 
 <div align="center">
 
